@@ -1,12 +1,12 @@
 # Practice Repo
 
-A sampl project for learing Git and GitHub.
+A sample project for learning Git and GitHub.
 
-## Fetures
+## Features
 
-- Simple calulator functions
-- Baisc math operatons
+- Simple calculator functions
+- Basic math operations
 
-## Instalation
+## Installation
 
-Clone this repositry and run the scripts.
+Clone this repository and run the scripts.
